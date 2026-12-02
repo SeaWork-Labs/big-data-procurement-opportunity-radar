@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "大数据招采商机雷达"
+display_name_en: "Big Data Procurement Opportunity Radar"
+short_description: "大数据招采线索查询与原文核验"
+description: "查询大数据平台、数据治理及相关服务的招采线索，按公告证据核验采购范围及阶段。"
+default_prompt: "使用 $big-data-procurement-opportunity-radar 查询大数据招采商机雷达，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天大数据招采商机雷达，先展示第一页并说明待核验事项。"
+- "核验我提供的数据治理项目公告，整理采购范围、资格条件和截止时间。"
+- "分析大数据平台招中标情况，说明样本覆盖和金额口径。"
+examples_en:
+- "Find recent big data procurement opportunities, starting with page one and noting unverified details."
+- "Review my data governance notice for procurement scope, eligibility and deadlines."
+- "Analyze big data platform tenders and awards, explaining sample coverage and amount definitions."
+interface:
+  display_name: "大数据招采商机雷达"
+  short_description: "大数据招采线索查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $big-data-procurement-opportunity-radar 查询大数据招采商机雷达，说明证据和待核验事项。"
